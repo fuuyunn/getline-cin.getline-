@@ -37,7 +37,7 @@ Text: Hello world
 Bytes: 11
 ```
 
-![示例 1 的运行截图](getline.png)
+![示例 1 的运行截图](images/getline.png)
 
 ## 2. cin.getline
 
@@ -74,7 +74,7 @@ Text: Hello world
 Bytes: 11
 ```
 
-![示例 2 的运行截图](cin-getline.png)
+![示例 2 的运行截图](images/cin-getline.png)
 
 ## 如何选择
 
